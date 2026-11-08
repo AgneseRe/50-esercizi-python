@@ -1,3 +1,5 @@
+# ESERCIZIO 13
+
 numero = int(input("Inserisci un numero intero: "))
 for i in range(1, 11):
     print(f"{numero} x {i:2d} = {numero*i:2d}")
