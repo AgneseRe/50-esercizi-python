@@ -2,10 +2,10 @@
 
 somma = 0
 
-scelta = ""
+scelta = input("Inserisci un numero ('fine' per terminare): ").strip().lower()
+
 while scelta != "fine":
-    scelta = input("Inserisci un numero oppure 'fine': ")
-    if scelta != "fine":
-        somma += int(scelta)
+    somma += int(scelta)
+    scelta = input("Inserisci un numero ('fine' per terminare): ").strip().lower()
 
 print(f"La somma dei numeri inseriti è {somma}.")
