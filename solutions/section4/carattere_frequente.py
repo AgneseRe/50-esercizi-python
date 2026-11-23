@@ -8,7 +8,6 @@ def trova_carattere_frequente(testo: str) -> str:
     carattere_max = max(frequenze, key=frequenze.get)
     return carattere_max
     
-
-testo = "Spam e bacon sono i migliori amici di un programmatore affamato."
+testo = "Spam e bacon sono i migliori amici di un programmatore."
 carattere_max = trova_carattere_frequente(testo)
 print(f"Il carattere più frequente è '{carattere_max}'")

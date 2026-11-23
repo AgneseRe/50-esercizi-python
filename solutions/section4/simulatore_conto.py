@@ -34,6 +34,7 @@ def menu():
         print("4. Esci")
 
         scelta = input("Quale operazione vuoi eseguire? ").strip()
+        # Match statements require Python 3.10 or newer
         match scelta:
             case "1":
                 saldo = deposita_saldo(saldo)
@@ -48,4 +49,4 @@ def menu():
                 print("\033[31mScelta NON valida.\033[0m")
         print()
 
-menu()
+menu()  # esegue la funzione
