@@ -34,19 +34,33 @@ def menu():
         print("4. Esci")
 
         scelta = input("Quale operazione vuoi eseguire? ").strip()
+
         # Match statements require Python 3.10 or newer
-        match scelta:
-            case "1":
-                saldo = deposita_saldo(saldo)
-            case "2":
-                saldo = preleva(saldo)
-            case "3":
-                mostra_saldo(saldo)
-            case "4":
-                print("Arrivederci e grazie.")
-                break
-            case _:
-                print("\033[31mScelta NON valida.\033[0m")
+        # match scelta:
+        #     case "1":
+        #         saldo = deposita_saldo(saldo)
+        #     case "2":
+        #         saldo = preleva(saldo)
+        #     case "3":
+        #         mostra_saldo(saldo)
+        #     case "4":
+        #         print("Arrivederci e grazie.")
+        #         break
+        #     case _:
+        #         print("\033[31mScelta NON valida.\033[0m")
+        # print()
+
+        if scelta == "1":
+            saldo = deposita_saldo(saldo)
+        elif scelta == "2":
+            saldo = preleva(saldo)
+        elif scelta == "3":
+            mostra_saldo(saldo)
+        elif scelta == "4":
+            print("Arrivederci e grazie.")
+            break
+        else:
+            print("\033[31mScelta NON valida.\033[0m")
         print()
 
 menu()  # esegue la funzione
