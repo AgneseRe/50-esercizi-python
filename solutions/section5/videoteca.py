@@ -7,7 +7,7 @@ class Film:
         self.anno = anno
 
     def __str__(self):
-        return f"'{self.titolo}' di {self.regista} ({self.anno})"
+        return f"{self.titolo:20s}{self.regista:20s}{self.anno:5d}"
 
 class Videoteca:
     def __init__(self):
@@ -21,37 +21,47 @@ class Videoteca:
         for film in self.lista_film:
             if film.regista == regista:
                 film_trovati.append(film)
-
-        if len(film_trovati) > 0:
-            for film in film_trovati:
-                print(film)
-        else:
-            print(f"\033[33mNon è stato trovato alcun film con regista {regista}.\033[0m")
+        return film_trovati
     
     def stampa_film(self):
-        if len(self.lista_film) > 0:
+        if self.lista_film:
             for film in self.lista_film:
                 print(film)
         else:
             print(f"\033[33mNessun film ancora presente.\033[0m")
 
 
-# Creazione oggetti di classe Videoteca e Film
+# Creazione della videoteca
 videoteca = Videoteca()
-film1 = Film("Primo film", "Mario Rossi", 2023)
-film2 = Film("Secondo film", "Guido Verdi", 2025)
-film3 = Film("Terzo film", "Anna Gialli", 2026)
-film4 = Film("Quarto film", "Mario Rossi", 2024)
 
+# Creazione dei film
+film1 = Film("PyCat", "Mario Rossi", 2023)
+film2 = Film("Bug life", "Guido Verdi", 2025)
+film3 = Film("CTRL + Miao", "Anna Gialli", 2026)
+film4 = Film("PythonLand", "Mario Rossi", 2024)
+
+# Stampa iniziale
 print("=== STAMPA FILM PRIMA DELL'AGGIUNTA ===")
 videoteca.stampa_film()
 
-print("\n=== STAMPA FILM DOPO L'AGGIUNTA ===")
+# Aggiunta dei film
 videoteca.aggiungi_film(film1)
 videoteca.aggiungi_film(film2)
 videoteca.aggiungi_film(film3)
 videoteca.aggiungi_film(film4)
+
+# Stampa finale
+print("\n=== STAMPA FILM DOPO L'AGGIUNTA ===")
 videoteca.stampa_film()
 
+# Ricerca per regista
 print("\n=== RICERCA FILM PER REGISTA ===")
-videoteca.cerca_film("Mario Rossi")
+
+regista = "Mario Rossi"
+film_trovati = videoteca.cerca_film(regista)
+
+if film_trovati:
+    for film in film_trovati:
+        print(film)
+else:
+    print(f"\033[33mNessun film trovato per il regista {regista}.\033[0m")
