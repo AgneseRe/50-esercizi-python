@@ -1,4 +1,4 @@
-# ESERCIZIO 40
+# ESERCIZIO 40 - ereditarietà
 
 class Veicolo:
     def __init__(self, marca: str, modello: str):
