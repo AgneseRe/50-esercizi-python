@@ -6,30 +6,34 @@ class Quadrato:
             raise ValueError("Il lato deve essere maggiore di zero.")
         self.lato = float(lato)
 
-    @property
-    def area(self) -> float:
-        return self.lato ** 2
-
     def __str__(self) -> str:
-        return f"Quadrato(lato={self.lato}, area={self.area})"
+        return f"Quadrato(lato={self.lato})"
 
     def __eq__(self, altro: object) -> bool:
-        return self.area == altro.area
+        if not isinstance(altro, Quadrato):
+            return NotImplemented
+        return self.lato == altro.lato
 
     def __lt__(self, altro: object) -> bool:
-        return self.area < altro.area
+        if not isinstance(altro, Quadrato):
+            return NotImplemented
+        return self.lato < altro.lato
 
     def __le__(self, altro: object) -> bool:
-        return self.area <= altro.area
+        if not isinstance(altro, Quadrato):
+            return NotImplemented
+        return self.lato <= altro.lato
 
     def __gt__(self, altro: object) -> bool:
-        return self.area > altro.area
+        if not isinstance(altro, Quadrato):
+            return NotImplemented
+        return self.lato > altro.lato
 
     def __ge__(self, altro: object) -> bool:
-        return self.area >= altro.area
+        if not isinstance(altro, Quadrato):
+            return NotImplemented
+        return self.lato >= altro.lato
 
-
-# Test
 q1 = Quadrato(4.0)
 q2 = Quadrato(6.5)
 q3 = Quadrato(4.0)
@@ -41,8 +45,8 @@ print("q3:", q3)
 print("\n--- Confronti ---")
 print("q1 == q3:", q1 == q3)   # __eq__
 print("q1 != q2:", q1 != q2)   # ricavato automaticamente da __eq__
-print("q1 < q2:", q1 < q2)     # __lt__ (più piccolo / meno grande)
-print("q2 > q1:", q2 > q1)     # __gt__ (più grande)
+print("q1 < q2:", q1 < q2)     # __lt__
+print("q2 > q1:", q2 > q1)     # __gt__
 print("q1 <= q3:", q1 <= q3)   # __le__
 print("q2 >= q1:", q2 >= q1)   # __ge__
 

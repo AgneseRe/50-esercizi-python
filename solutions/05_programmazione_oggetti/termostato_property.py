@@ -1,4 +1,4 @@
-# ESERCIZIO 42 - incapsulamento con @property e setter
+# ESERCIZIO 42 - incapsulamento con property
 
 class Termostato:
     def __init__(self, temperatura: float = 20.0, umidita: float = 50.0):
@@ -18,10 +18,10 @@ class Termostato:
     
     @temperatura.setter
     def temperatura(self, nuova_temperatura: float):
-        if 5 <= nuova_temperatura <= 35:
+        if -5 <= nuova_temperatura <= 35:
             self._temperatura = nuova_temperatura
         else:
-            print("Temperatura NON valida. Deve essere compresa tra 5 e 35.")
+            print("Temperatura NON valida. Tra -5 e 35 °C.")
 
     @property
     def umidita(self):
@@ -32,25 +32,24 @@ class Termostato:
         if 0 <= nuova_umidita <= 100:
             self._umidita = nuova_umidita
         else:
-            print("Umidità NON valida. Deve essere compresa tra 0 e 100.")
+            print("Umidità NON valida. Tra 0 e 100%.")
 
     @property
     def stato_comfort(self) :
-        if 19.0 <= self.temperatura <= 23.0 and 40.0 <= self.umidita <= 60.0:
+        if (19.0 <= self.temperatura <= 23.0 and 
+            40.0 <= self.umidita <= 60.0):
             return "Confortevole"
         return "Da regolare"
 
-# Test
 t = Termostato()
 print(f"Stato iniziale: {t}")
 
+print("\n*** Set con temperatura 22.5 °C e umidità 65% ***")
 t.temperatura = 22.5
-t.umidita = 55.0
+t.umidita = 65.0
 print(f"Stato aggiornato: {t}")
 
-print(f"\nLettura temperatura: {t.temperatura} °C")
-print(f"Lettura umidità: {t.umidita} %\n")
-
+print("\n*** Set con temperatura 40 °C e umidità 110% ***")
 t.temperatura = 40
 t.umidita = 110
 print(f"\nStato finale: {t}")
