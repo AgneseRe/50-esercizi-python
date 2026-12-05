@@ -1,8 +1,8 @@
 # 50 esercizi Python
-![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
-![Esercizi](https://img.shields.io/badge/Esercizi-50-64748B?style=flat-square)
-![Sezioni](https://img.shields.io/badge/Sezioni-6-64748B?style=flat-square)
-![Stato](https://img.shields.io/badge/Stato-In%20corso-D97706?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+![Esercizi](https://img.shields.io/badge/Esercizi-50-64748B)
+![Sezioni](https://img.shields.io/badge/Sezioni-6-64748B)
+![Stato](https://img.shields.io/badge/Stato-In%20corso-D97706)
 
 Un percorso pratico e graduale per imparare e consolidare le basi della programmazione Python e proseguire con sicurezza, fino alla programmazione a oggetti, con un'introduzione agli algoritmi di Machine Learning. Il materiale è realizzato a titolo puramente personale e senza alcun fine commerciale.
 
