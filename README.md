@@ -1,67 +1,31 @@
-# Python – Esercizi e Soluzioni
+# 50 esercizi Python
+![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+![Esercizi](https://img.shields.io/badge/Esercizi-50-0F1B33?style=flat-square)
+![Sezioni](https://img.shields.io/badge/Sezioni-6-0F1B33?style=flat-square)
+![Stato: in corso](https://img.shields.io/badge/Stato-in%20corso-E0A800?style=flat-square)
 
-**Un percorso pratico per imparare Python, dalle basi della programmazione alla Programmazione Orientata agli Oggetti, con un'introduzione al Machine Learning.**
+Un percorso pratico e graduale per imparare e consolidare le basi della programmazione Python e proseguire con sicurezza, fino alla programmazione a oggetti, con un'introduzione agli algoritmi di Machine Learning. Il materiale è realizzato a titolo puramente personale e senza alcun fine commerciale.
 
-Un workbook didattico gratuito in lingua italiana, pensato per chi desidera imparare Python attraverso la pratica e il ragionamento.
+## Panoramica
+La raccolta comprende 50 esercizi, suddivisi in 6 sezioni tematiche, ciascuna dedicata a uno specifico macroargomento. Gli esercizi sono organizzati secondo un livello di difficoltà crescente, con l'obiettivo di favorire un apprendimento graduale e consolidare le competenze acquisite. Ogni esercizio include una consegna, un esempio di input dove previsto, indicazioni e suggerimenti utili per la risoluzione, oltre a una possibile soluzione. 
 
----
+Si riporta di seguito il dettaglio di ciascuna sezione, con rispettivo argomento trattato e numerazione degli esercizi. La sesta sezione è attualmente in fase di completamento.
 
-## 📘 Il progetto
+| Sezione | Argomenti | Esercizi |
+|:-------:|-----------|:--------:|
+| 1 | Variabili e operatori aritmetici | 1-7 |
+| 2 | Condizioni, operatori logici e cicli | 8-16 |
+| 3 | Liste, tuple, set e dizionari | 17-27 |
+| 4 | Funzioni | 28-35 |
+| 5 | Programmazione a oggetti | 36-44 |
+| 6 | Introduzione al Machine Learning | 45-50 |
 
-Questo progetto nasce con l'obiettivo di offrire uno strumento di supporto concreto a chiunque voglia avvicinarsi al linguaggio Python o consolidare le proprie conoscenze.
+## Note e contributi
+Gli esercizi sono stati realizzati a scopo esclusivamente didattico e preparati e revisionati con la massima attenzione. Tuttavia, non si garantisce l'assenza di errori, imprecisioni o refusi. Il materiale ha finalità puramente formative e le soluzioni proposte rappresentano possibili approcci alla risoluzione dei problemi, senza pretesa di essere gli unici o necessariamente i più efficaci.
 
-Il materiale è organizzato in **50 esercizi originali**, progettati per accompagnare gradualmente nell'apprendimento dei principali concetti della programmazione. Il percorso parte dalle fondamenta del linguaggio e procede verso argomenti più avanzati, con una prima introduzione al mondo del Machine Learning.
+Eventuali segnalazioni di errori, suggerimenti o proposte di miglioramento sono benvenuti. Ogni contributo sarà apprezzato e rappresenterà un prezioso aiuto per migliorare la raccolta.
 
-## 🎯 Argomenti trattati
+## Licenza e utilizzo
+Il materiale è gratuito, liberamente consultabile e scaricabile per finalità di studio e apprendimento personale.
 
-Gli esercizi coprono diversi aspetti del linguaggio Python:
-
-- **Fondamenti di Python:** variabili, tipi di dato, operatori.
-- **Strutture di controllo:** condizioni, cicli e iterazioni.
-- **Strutture dati:** liste, tuple, set e dizionari.
-- **Funzioni:** definizione, parametri, valori di ritorno.
-- **Programmazione Orientata agli Oggetti (OOP):** classi, oggetti, ereditarietà e metodi.
-- **Machine Learning:** introduzione ai concetti fondamentali e prime applicazioni.
-
-## 📚 Cosa troverai
-
-- 50 esercizi originali, organizzati per argomento
-- Un percorso di apprendimento progressivo
-- Soluzioni degli esercizi per verificare e approfondire il proprio lavoro
-- Esempi di codice e applicazioni pratiche
-- Un'introduzione ai concetti di Machine Learning
-
-## 🚀 A chi è rivolto
-
-Il progetto è pensato per:
-
-- Chi desidera imparare Python partendo da zero.
-- Studenti che vogliono esercitarsi e consolidare le proprie conoscenze.
-- Programmatori alle prime armi che desiderano approfondire alcuni concetti.
-- Chi vuole avvicinarsi alla Programmazione Orientata agli Oggetti e al Machine Learning.
-
-## 📥 Download
-
-L'ebook completo e le relative soluzioni sono disponibili gratuitamente all'interno di questo repository.
-
-Puoi consultare, scaricare e utilizzare il materiale liberamente per il tuo percorso di apprendimento.
-
-## 🤝 Contributi e segnalazioni
-
-Il progetto è in continua evoluzione e ogni contributo è benvenuto.
-
-Se dovessi individuare errori, imprecisioni o avere suggerimenti per migliorare gli esercizi e le soluzioni, puoi segnalarli aprendo una **Issue** su GitHub. Ogni segnalazione sarà un'occasione per migliorare il materiale e renderlo sempre più completo e utile per tutta la community.
-
-## 📄 Licenza e utilizzo
-
-Questo materiale è distribuito gratuitamente con finalità esclusivamente didattiche.
-
-## ⭐ Un piccolo supporto
-
-Se questo progetto ti è stato utile, puoi lasciare una ⭐ al repository GitHub.
-
-È un piccolo gesto che aiuta a dare visibilità al progetto e a farlo conoscere ad altre persone interessate a imparare Python.
-
----
-
-**Buono studio e buon coding! 🐍**
+© 2026 Agnese Re. Tutti i diritti riservati.
