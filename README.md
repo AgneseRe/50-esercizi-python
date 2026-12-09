@@ -42,7 +42,7 @@ Il materiale è organizzato in sei sezioni, ciascuna dedicata a uno specifico ma
 ```bash
 # 1. Clona il repository
 git clone https://github.com/AgneseRe/50-esercizi-python.git
-cd 50-esercizi-python
+cd 50-esercizi-python/soluzioni
 
 # 2. (Consigliato) crea un ambiente virtuale
 python -m venv .venv

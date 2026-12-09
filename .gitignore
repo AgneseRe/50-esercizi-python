@@ -1,0 +1,58 @@
+
+# Ambienti virtuali Python
+venv/
+.venv/
+env/
+ENV/
+
+# File Python compilati
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuzione e packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# File temporanei e log
+*.log
+*.tmp
+*.bak
+
+# Test e coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# IDE ed editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# File di configurazione locali
+.env
+.env.*
+!.env.example
+
+# Cache e strumenti Python
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.dmypy.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Packaging Python
+pip-wheel-metadata/
