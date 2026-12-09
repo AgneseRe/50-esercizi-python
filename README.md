@@ -3,6 +3,7 @@
 <img src="assets/50-esercizi-python-banner.png" alt="50 esercizi Python: un percorso pratico per consolidare le basi e andare oltre con sicurezza" width="84%">
 
 <br>
+<br>
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-90C2F2?style=flat-square&logo=python&logoColor=white&labelColor=101C35)
 ![Esercizi](https://img.shields.io/badge/Esercizi-50-90C2F2?style=flat-square&labelColor=101C35)
