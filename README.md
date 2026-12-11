@@ -63,15 +63,16 @@ python 01_variabili_operatori/perimetro_area.py
 ```text
 50-esercizi-python/
 ├── assets/                  # immagini e materiale grafico
-├── 01_variabili_operatori/
-├── 02_condizioni_cicli/
-├── 03_liste_tuple_set_dizionari/
-├── 04_funzioni/
-├── 05_programmazione_oggetti/
-├── 06_machine_learning/
-├── requirements.txt
-├── 50-esercizi-python
-└── README.md
+├── soluzioni/               
+│   ├── 01_variabili_operatori/
+│   ├── 02_condizioni_cicli/
+│   ├── 03_liste_tuple_set_dizionari/
+│   ├── 04_funzioni/
+│   ├── 05_programmazione_oggetti/
+│   └── 06_machine_learning/
+├── 50-esercizi-python.pdf
+├── README.md
+└── requirements.txt
 ```
 
 ## Contributi
