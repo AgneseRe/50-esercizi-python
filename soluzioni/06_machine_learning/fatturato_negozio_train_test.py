@@ -38,7 +38,6 @@ y = np.array([
 # Divisione training e test set
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=TEST_SIZE, random_state=42)
 
-print("*** DIMENSIONI DATASET ***")
 print(f"Training set: {X_train.shape[0]} osservazioni")
 print(f"Test set: {X_test.shape[0]} osservazioni")
 
@@ -47,7 +46,7 @@ modello = LinearRegression()
 modello.fit(X_train, y_train)   # su dati di TRAINING
 
 print("\n*** PARAMETRI MODELLO ***")
-print("Coefficiente angolare")
+print("Coefficienti")
 for (feature, coeff) in zip(features, modello.coef_):
     print(f"\t{feature}: {coeff:.2f}")
 print(f"Intercetta: {modello.intercept_:.2f}")
@@ -64,5 +63,5 @@ rmse_train = np.sqrt(mse_train)
 rmse_test = np.sqrt(mse_test)
 
 print("\n*** VALUTAZIONE DEL MODELLO ***")
-print(f"{'Training':15s}MSE {mse_train:.2f}, RMSE {rmse_train:.2f}")
-print(f"{'Test':15s}MSE {mse_test:.2f}, RMSE {rmse_test:.2f}")
+print(f"Training   MSE {mse_train:.2f}, RMSE {rmse_train:.2f}")
+print(f"Test       MSE {mse_test:.2f}, RMSE {rmse_test:.2f}")
