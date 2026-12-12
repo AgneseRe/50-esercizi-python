@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>50 Esercizi Python — Dispensa</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(15, 23, 42, 0.92);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border);
+            padding: 14px 20px;
+        }
+        .nav-inner {
+            max-width: 960px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 1.15rem;
+        }
+        .actions {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        a.btn {
+            text-decoration: none;
+            color: var(--text);
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 7px 14px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            transition: border-color 0.2s, transform 0.15s;
+        }
+        a.btn:hover {
+            border-color: var(--accent);
+            transform: translateY(-1px);
+        }
+        a.btn.primary {
+            background: var(--accent);
+            color: #0f172a;
+            font-weight: 600;
+            border-color: var(--accent);
+        }
+        main {
+            max-width: 960px;
+            margin: 28px auto;
+            padding: 0 16px 48px;
+        }
+        .page-card {
+            margin: 0 0 28px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 16px;
+            font-size: 0.85rem;
+            color: var(--muted);
+            border-bottom: 1px solid var(--border);
+        }
+        .page-header a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .page-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body id="top">
+    <header>
+        <div class="nav-inner">
+            <h1>50 Esercizi Python</h1>
+            <div class="actions">
+                <a class="btn primary" href="../soluzioni/">Vai alle Soluzioni</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        
+        <figure class="page-card" id="pag-1">
+            <div class="page-header">
+                <span>Pagina 1 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_001.webp" alt="Pagina 1 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-2">
+            <div class="page-header">
+                <span>Pagina 2 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_002.webp" alt="Pagina 2 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-3">
+            <div class="page-header">
+                <span>Pagina 3 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_003.webp" alt="Pagina 3 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-4">
+            <div class="page-header">
+                <span>Pagina 4 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_004.webp" alt="Pagina 4 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-5">
+            <div class="page-header">
+                <span>Pagina 5 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_005.webp" alt="Pagina 5 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-6">
+            <div class="page-header">
+                <span>Pagina 6 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_006.webp" alt="Pagina 6 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-7">
+            <div class="page-header">
+                <span>Pagina 7 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_007.webp" alt="Pagina 7 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-8">
+            <div class="page-header">
+                <span>Pagina 8 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_008.webp" alt="Pagina 8 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-9">
+            <div class="page-header">
+                <span>Pagina 9 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_009.webp" alt="Pagina 9 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-10">
+            <div class="page-header">
+                <span>Pagina 10 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_010.webp" alt="Pagina 10 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-11">
+            <div class="page-header">
+                <span>Pagina 11 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_011.webp" alt="Pagina 11 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-12">
+            <div class="page-header">
+                <span>Pagina 12 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_012.webp" alt="Pagina 12 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-13">
+            <div class="page-header">
+                <span>Pagina 13 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_013.webp" alt="Pagina 13 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-14">
+            <div class="page-header">
+                <span>Pagina 14 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_014.webp" alt="Pagina 14 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-15">
+            <div class="page-header">
+                <span>Pagina 15 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_015.webp" alt="Pagina 15 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-16">
+            <div class="page-header">
+                <span>Pagina 16 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_016.webp" alt="Pagina 16 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-17">
+            <div class="page-header">
+                <span>Pagina 17 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_017.webp" alt="Pagina 17 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-18">
+            <div class="page-header">
+                <span>Pagina 18 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_018.webp" alt="Pagina 18 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-19">
+            <div class="page-header">
+                <span>Pagina 19 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_019.webp" alt="Pagina 19 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-20">
+            <div class="page-header">
+                <span>Pagina 20 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_020.webp" alt="Pagina 20 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-21">
+            <div class="page-header">
+                <span>Pagina 21 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_021.webp" alt="Pagina 21 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-22">
+            <div class="page-header">
+                <span>Pagina 22 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_022.webp" alt="Pagina 22 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-23">
+            <div class="page-header">
+                <span>Pagina 23 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_023.webp" alt="Pagina 23 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-24">
+            <div class="page-header">
+                <span>Pagina 24 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_024.webp" alt="Pagina 24 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-25">
+            <div class="page-header">
+                <span>Pagina 25 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_025.webp" alt="Pagina 25 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-26">
+            <div class="page-header">
+                <span>Pagina 26 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_026.webp" alt="Pagina 26 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-27">
+            <div class="page-header">
+                <span>Pagina 27 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_027.webp" alt="Pagina 27 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-28">
+            <div class="page-header">
+                <span>Pagina 28 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_028.webp" alt="Pagina 28 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-29">
+            <div class="page-header">
+                <span>Pagina 29 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_029.webp" alt="Pagina 29 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-30">
+            <div class="page-header">
+                <span>Pagina 30 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_030.webp" alt="Pagina 30 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-31">
+            <div class="page-header">
+                <span>Pagina 31 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_031.webp" alt="Pagina 31 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-32">
+            <div class="page-header">
+                <span>Pagina 32 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_032.webp" alt="Pagina 32 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-33">
+            <div class="page-header">
+                <span>Pagina 33 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_033.webp" alt="Pagina 33 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-34">
+            <div class="page-header">
+                <span>Pagina 34 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_034.webp" alt="Pagina 34 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-35">
+            <div class="page-header">
+                <span>Pagina 35 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_035.webp" alt="Pagina 35 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-36">
+            <div class="page-header">
+                <span>Pagina 36 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_036.webp" alt="Pagina 36 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-37">
+            <div class="page-header">
+                <span>Pagina 37 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_037.webp" alt="Pagina 37 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-38">
+            <div class="page-header">
+                <span>Pagina 38 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_038.webp" alt="Pagina 38 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-39">
+            <div class="page-header">
+                <span>Pagina 39 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_039.webp" alt="Pagina 39 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-40">
+            <div class="page-header">
+                <span>Pagina 40 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_040.webp" alt="Pagina 40 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-41">
+            <div class="page-header">
+                <span>Pagina 41 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_041.webp" alt="Pagina 41 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-42">
+            <div class="page-header">
+                <span>Pagina 42 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_042.webp" alt="Pagina 42 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-43">
+            <div class="page-header">
+                <span>Pagina 43 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_043.webp" alt="Pagina 43 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-44">
+            <div class="page-header">
+                <span>Pagina 44 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_044.webp" alt="Pagina 44 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-45">
+            <div class="page-header">
+                <span>Pagina 45 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_045.webp" alt="Pagina 45 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-46">
+            <div class="page-header">
+                <span>Pagina 46 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_046.webp" alt="Pagina 46 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-47">
+            <div class="page-header">
+                <span>Pagina 47 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_047.webp" alt="Pagina 47 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-48">
+            <div class="page-header">
+                <span>Pagina 48 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_048.webp" alt="Pagina 48 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-49">
+            <div class="page-header">
+                <span>Pagina 49 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_049.webp" alt="Pagina 49 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-50">
+            <div class="page-header">
+                <span>Pagina 50 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_050.webp" alt="Pagina 50 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-51">
+            <div class="page-header">
+                <span>Pagina 51 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_051.webp" alt="Pagina 51 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-52">
+            <div class="page-header">
+                <span>Pagina 52 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_052.webp" alt="Pagina 52 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-53">
+            <div class="page-header">
+                <span>Pagina 53 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_053.webp" alt="Pagina 53 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-54">
+            <div class="page-header">
+                <span>Pagina 54 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_054.webp" alt="Pagina 54 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-55">
+            <div class="page-header">
+                <span>Pagina 55 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_055.webp" alt="Pagina 55 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-56">
+            <div class="page-header">
+                <span>Pagina 56 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_056.webp" alt="Pagina 56 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-57">
+            <div class="page-header">
+                <span>Pagina 57 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_057.webp" alt="Pagina 57 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-58">
+            <div class="page-header">
+                <span>Pagina 58 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_058.webp" alt="Pagina 58 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-59">
+            <div class="page-header">
+                <span>Pagina 59 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_059.webp" alt="Pagina 59 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-60">
+            <div class="page-header">
+                <span>Pagina 60 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_060.webp" alt="Pagina 60 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-61">
+            <div class="page-header">
+                <span>Pagina 61 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_061.webp" alt="Pagina 61 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-62">
+            <div class="page-header">
+                <span>Pagina 62 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_062.webp" alt="Pagina 62 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-63">
+            <div class="page-header">
+                <span>Pagina 63 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_063.webp" alt="Pagina 63 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-64">
+            <div class="page-header">
+                <span>Pagina 64 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_064.webp" alt="Pagina 64 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-65">
+            <div class="page-header">
+                <span>Pagina 65 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_065.webp" alt="Pagina 65 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-66">
+            <div class="page-header">
+                <span>Pagina 66 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_066.webp" alt="Pagina 66 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-67">
+            <div class="page-header">
+                <span>Pagina 67 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_067.webp" alt="Pagina 67 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-68">
+            <div class="page-header">
+                <span>Pagina 68 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_068.webp" alt="Pagina 68 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-69">
+            <div class="page-header">
+                <span>Pagina 69 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_069.webp" alt="Pagina 69 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-70">
+            <div class="page-header">
+                <span>Pagina 70 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_070.webp" alt="Pagina 70 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-71">
+            <div class="page-header">
+                <span>Pagina 71 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_071.webp" alt="Pagina 71 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-72">
+            <div class="page-header">
+                <span>Pagina 72 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_072.webp" alt="Pagina 72 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-73">
+            <div class="page-header">
+                <span>Pagina 73 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_073.webp" alt="Pagina 73 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-74">
+            <div class="page-header">
+                <span>Pagina 74 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_074.webp" alt="Pagina 74 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-75">
+            <div class="page-header">
+                <span>Pagina 75 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_075.webp" alt="Pagina 75 del libro" loading="lazy">
+        </figure>
+        
+
+        <figure class="page-card" id="pag-76">
+            <div class="page-header">
+                <span>Pagina 76 di 76</span>
+                <a href="#top">Torna su ↑</a>
+            </div>
+            <img src="pages/page_076.webp" alt="Pagina 76 del libro" loading="lazy">
+        </figure>
+        
+    </main>
+</body>
+</html>

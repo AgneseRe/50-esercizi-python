@@ -63,6 +63,11 @@ python 01_variabili_operatori/perimetro_area.py
 ```text
 50-esercizi-python/
 ├── assets/                  # immagini e materiale grafico
+├── docs/
+│   ├── pages/
+│   │   ├── page_001.webp
+│   │   └── ...
+│   └── index.html
 ├── soluzioni/               
 │   ├── 01_variabili_operatori/
 │   ├── 02_condizioni_cicli/
