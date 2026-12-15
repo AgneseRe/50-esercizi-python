@@ -13,7 +13,7 @@ from sklearn.metrics import (accuracy_score, confusion_matrix)
 def stampa_osservazioni(target_names, y):
     classes, counts = np.unique(y, return_counts=True)
     for class_id, count in zip(classes, counts):
-        print(f"\t{target_names[class_id]:10s} -> {count} osservazioni")
+        print(f"\t{target_names[class_id]:10s} -> {count}")
 
 TEST_SIZE = 0.20
 K = 5
@@ -80,4 +80,13 @@ plt.xlabel("Predicted")
 plt.ylabel("Actual")
 
 plt.tight_layout()
+
+# Avviare script da cartella '06_machine_learning' per evitare FileNotFoundError
+# Situazione risolvibile in modo sicuro mediante utilizzo modulo pathlib
+plt.savefig(
+    "../../assets/results/classificazione_iris_confusion_matrix.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
 plt.show()
