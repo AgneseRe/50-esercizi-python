@@ -8,7 +8,6 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-90C2F2?style=flat-square&logo=python&logoColor=white&labelColor=101C35)
 ![Esercizi](https://img.shields.io/badge/Esercizi-50-90C2F2?style=flat-square&labelColor=101C35)
 [![Scarica PDF](https://img.shields.io/badge/Scarica-PDF-90C2F2?style=flat-square&labelColor=101C35)](https://github.com/AgneseRe/50-esercizi-python/releases/latest/download/50-esercizi-python.pdf)
-![Stato](https://img.shields.io/badge/Stato-in%20corso-FFD43B?style=flat-square&labelColor=101C35)
 
 **Un percorso pratico e graduale per consolidare le basi di Python.**<br>
 Dalle strutture fondamentali alla programmazione a oggetti, con un'introduzione agli algoritmi di Machine Learning.
@@ -25,7 +24,7 @@ Il repository raccoglie 50 esercizi, organizzati secondo un livello di difficolt
 
 ## Percorso
 
-Il materiale è organizzato in sei sezioni, ciascuna dedicata a uno specifico macroargomento. La sesta sezione è attualmente in fase di completamento.
+Il materiale è organizzato in sei sezioni, ciascuna dedicata a uno specifico macroargomento.
 
 | #  | Sezione                              | Esercizi   |
 | -- | ------------------------------------ | :--------: |
